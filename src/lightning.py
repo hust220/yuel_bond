@@ -11,7 +11,6 @@ from src.datasets import (
     BondDataset, get_dataloader, collate
 )
 from src.utils import sum_except_batch
-from src.molecule_builder import build_molecules
 from typing import Dict, List, Optional
 from tqdm import tqdm
 from torch.nn import functional as F
