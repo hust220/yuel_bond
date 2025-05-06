@@ -1,8 +1,10 @@
 analyses
+!analyses/*.py
 data
 datasets
 logs
 models
-preprocess_dataset.py
 __pycache__
 tests
+!tests/*.py
+data_to_upload
