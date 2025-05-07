@@ -4,7 +4,7 @@ import pytorch_lightning as pl
 import torch
 import wandb
 
-from src import metrics, utils, const
+from src import utils, const
 from src.gnn import GNN
 from src.const import N_RESIDUE_TYPES, TORCH_INT
 from src.datasets import (

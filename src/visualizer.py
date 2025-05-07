@@ -8,7 +8,6 @@ import random
 
 from sklearn.decomposition import PCA
 from src import const
-from src.molecule_builder import get_bond_order
 from rdkit import Chem
 from rdkit.Chem import AllChem
 
